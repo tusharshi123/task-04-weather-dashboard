@@ -1,0 +1,6 @@
+{
+  "name": "SkyCast – Weather Dashboard",
+  "description": "An asynchronous Vanilla JavaScript weather dashboard powered by Open-Meteo Geocoding and Forecast REST APIs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
